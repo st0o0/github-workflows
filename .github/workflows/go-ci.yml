@@ -15,6 +15,10 @@ on:
         description: Image name for Docker build (without registry)
         type: string
         default: 'app'
+      unit-timeout-minutes:
+        description: Timeout of the unit job, raise it when the ci-post-build hook runs long checks
+        type: number
+        default: 10
 
 env:
   GOTELEMETRY: "off"
@@ -22,7 +26,7 @@ env:
 jobs:
   unit:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: ${{ inputs.unit-timeout-minutes }}
     permissions:
       contents: read
     steps:
@@ -30,6 +34,14 @@ jobs:
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
           go-version-file: go.mod
+      - name: CI setup hook
+        uses: ./.github/actions/ci-setup
+        if: hashFiles('.github/actions/ci-setup/action.yml') != ''
+      - name: Build
+        run: go build ./...
+      - name: CI post-build hook
+        uses: ./.github/actions/ci-post-build
+        if: hashFiles('.github/actions/ci-post-build/action.yml') != ''
       - run: go test -race ./...
 
   lint:

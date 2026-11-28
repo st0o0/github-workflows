@@ -50,7 +50,9 @@ A moving `v1` tag that tracks the latest `v1.x.x` release is also published for 
 
 | Workflow | Description |
 |---|---|
-| `go-ci.yml` | Tests (race), go.mod tidy check, golangci-lint, hadolint, Docker build + optional smoke test |
+| `go-ci.yml` | Build, tests (race), go.mod tidy check, golangci-lint, hadolint, Docker build + optional smoke test |
+
+The unit job of `go-ci.yml` runs the optional composite actions `.github/actions/ci-setup` (before the build) and `.github/actions/ci-post-build` (after the build, before the tests) from the **consumer repo** if they exist. Raise `unit-timeout-minutes` when a hook runs long checks.
 
 ### .NET
 
