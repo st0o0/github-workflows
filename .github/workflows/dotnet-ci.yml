@@ -16,7 +16,7 @@ on:
         type: boolean
         default: true
       check-format:
-        description: Run dotnet format whitespace check
+        description: Run the full dotnet format check (whitespace, style and analyzers)
         type: boolean
         default: true
       locked-mode:
@@ -100,7 +100,7 @@ jobs:
         run: dotnet restore ${{ inputs.solution-file }} ${{ inputs.locked-mode && '--locked-mode' || '' }}
       - if: inputs.check-format
         working-directory: ${{ inputs.solution-path }}
-        run: dotnet format ${{ inputs.solution-file }} whitespace --no-restore --verify-no-changes
+        run: dotnet format ${{ inputs.solution-file }} --no-restore --verify-no-changes
       - if: inputs.slopwatch
         name: Restore tools
         run: dotnet tool restore
