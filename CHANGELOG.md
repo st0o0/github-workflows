@@ -1,5 +1,31 @@
 # Changelog
 
+## [1.2.0](https://github.com/st0o0/github-workflows/compare/v1.1.0...v1.2.0) (2026-12-11)
+
+
+### Features
+
+* **dotnet-ci:** run the full dotnet format check instead of whitespace only ([8cf1fff](https://github.com/st0o0/github-workflows/commit/8cf1fff6b2ae085c2508b568ba9629be9af499c0))
+
+
+### Bug Fixes
+
+* **dotnet-ci:** fail the slopwatch step on warnings ([8d8b59c](https://github.com/st0o0/github-workflows/commit/8d8b59c657c434d8fa4f6c37eac36efd748e2d2c))
+* **go-ci:** use pipe-separated GOPROXY to survive transient proxy errors ([140d0ea](https://github.com/st0o0/github-workflows/commit/140d0ea954c12d5496d6b2073f11075c887d71f1))
+
+
+### Maintenance
+
+* **deps:** update actions/setup-node digest to 8fccf15 ([18c2dd1](https://github.com/st0o0/github-workflows/commit/18c2dd194228e29081e5f75b5451a009b2fef744))
+* **deps:** update astral-sh/setup-uv action to v10.4.1 ([656ee42](https://github.com/st0o0/github-workflows/commit/656ee4265cda27f2336f1bad305d5482d05b7d1c))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([2c4419e](https://github.com/st0o0/github-workflows/commit/2c4419e40231a32a17953fc4ff29e2373e9965a7))
+* **deps:** update danielpalme/ReportGenerator-GitHub-Action digest to bda4c92 ([0f81b80](https://github.com/st0o0/github-workflows/commit/0f81b80d476765cf6515e4f7d00ac404ac3d9ba8))
+* **deps:** update danielpalme/ReportGenerator-GitHub-Action digest to fd404d0 ([2c462db](https://github.com/st0o0/github-workflows/commit/2c462db10e134735f5c585eea029d7f4e81090aa))
+* **deps:** update github/codeql-action digest to 8195958 ([3ae306a](https://github.com/st0o0/github-workflows/commit/3ae306a33777dca9322e7e581162426d0d647dc4))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([22c5a2b](https://github.com/st0o0/github-workflows/commit/22c5a2b783e780ea00ac9e1393f6985ba1d4cf6a))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([bd0cd04](https://github.com/st0o0/github-workflows/commit/bd0cd04bf96cc408e3cd4d49efebd0799a45154d))
+* **deps:** update reviewdog/action-actionlint digest to 21b0d2b ([c72f81d](https://github.com/st0o0/github-workflows/commit/c72f81dcca1dd45a84f7ad8577e7f96ec8cd4180))
+
 ## [1.1.0](https://github.com/st0o0/github-workflows/compare/v1.0.0...v1.1.0) (2026-11-28)
 
 
