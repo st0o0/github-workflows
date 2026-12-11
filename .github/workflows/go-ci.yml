@@ -22,6 +22,7 @@ on:
 
 env:
   GOTELEMETRY: "off"
+  GOPROXY: "https://proxy.golang.org|direct"
 
 jobs:
   unit:
