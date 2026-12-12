@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/st0o0/github-workflows/compare/v1.2.0...v1.2.1) (2026-12-12)
+
+
+### Maintenance
+
+* **deps:** update reviewdog/action-actionlint digest to 63472f1 ([7490bb3](https://github.com/st0o0/github-workflows/commit/7490bb3e14b4fc45f7c88d33bb2c677d0864ef91))
+
 ## [1.2.0](https://github.com/st0o0/github-workflows/compare/v1.1.0...v1.2.0) (2026-12-11)
 
 
