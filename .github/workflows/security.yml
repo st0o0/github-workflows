@@ -34,7 +34,10 @@ jobs:
           push: false
           load: true
           tags: ${{ inputs.docker-image-name }}:scan
-          cache-from: type=gha
+          # No layer cache: a cached `apk upgrade` / `apt-get upgrade` layer would hide
+          # package fixes published since it was built and keep their alerts open.
+          pull: true
+          no-cache: true
       - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: ${{ inputs.docker-image-name }}:scan

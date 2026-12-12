@@ -73,8 +73,9 @@ jobs:
             index:org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
             index:org.opencontainers.image.version=${{ inputs.version }}
           build-args: VERSION=${{ inputs.version }}
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
+          # No layer cache: a release must pick up current base image and package fixes.
+          pull: true
+          no-cache: true
           provenance: true
           sbom: true
 
