@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.2.2](https://github.com/st0o0/github-workflows/compare/v1.2.1...v1.2.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **labeler:** preserve autorelease labels from release-please ([cb1d730](https://github.com/st0o0/github-workflows/commit/cb1d730c7a6d892cc76c84bd429a9162fb110511))
+
+
+### Maintenance
+
+* **deps:** update actions/upload-pages-artifact digest to 184611a ([2376d53](https://github.com/st0o0/github-workflows/commit/2376d535d36af9f8b631beaf9412a61501719fae))
+* **deps:** update github/codeql-action digest to 536ab0c ([78702ea](https://github.com/st0o0/github-workflows/commit/78702eaa77f464d37f218ce619525195223a4eea))
+* **deps:** update golangci/golangci-lint-action action to v10 ([0ed8976](https://github.com/st0o0/github-workflows/commit/0ed8976279305c2b5d315e8dc7d39872d14207de))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([9137bfd](https://github.com/st0o0/github-workflows/commit/9137bfdde14d22670544f4a1552c0c28c7070109))
+* **deps:** update googleapis/release-please-action digest to 551209b ([c9aa3d0](https://github.com/st0o0/github-workflows/commit/c9aa3d03ceeea3af7b719d546278bc474faf3720))
+* **deps:** update reviewdog/action-actionlint digest to baca625 ([0c6a7eb](https://github.com/st0o0/github-workflows/commit/0c6a7ebf819eccfe14513b637414d1d189fa1de9))
+* **deps:** update reviewdog/action-actionlint digest to d45c560 ([026da94](https://github.com/st0o0/github-workflows/commit/026da94c3b02e2a40e0068a33766ac65d2172c28))
+
 ## [1.2.1](https://github.com/st0o0/github-workflows/compare/v1.2.0...v1.2.1) (2026-12-12)
 
 
