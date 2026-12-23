@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/st0o0/github-workflows/compare/v1.2.2...v1.2.3) (2026-12-23)
+
+
+### Maintenance
+
+* **deps:** update danielpalme/ReportGenerator-GitHub-Action digest to 9535cb1 ([c81f17f](https://github.com/st0o0/github-workflows/commit/c81f17fba64cb1c4cedefa25aba09d19f5dc8625))
+
 ## [1.2.2](https://github.com/st0o0/github-workflows/compare/v1.2.1...v1.2.2) (2026-12-21)
 
 
